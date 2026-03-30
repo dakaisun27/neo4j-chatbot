@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -X:*)",
+      "Bash(pip install:*)",
+      "Bash(timeout 5 python web_app.py)",
+      "Bash(ls -lh d:/claudecode/dtclaw/neo4j_chatbot/*.py d:/claudecode/dtclaw/neo4j_chatbot/*.json)",
+      "Bash(timeout 3 python web_app.py)",
+      "Bash(curl -s http://localhost:5000)",
+      "Bash(pkill -f \"python web_app.py\")",
+      "Bash(taskkill //F //IM python.exe //FI \"WINDOWTITLE eq web_app*\")",
+      "Bash(python run_cli.py:*)",
+      "Bash(find d:/claudecode/dtclaw/neo4j_chatbot_v2/web -name *.png -o -name *.jpg)"
+    ]
+  }
+}
